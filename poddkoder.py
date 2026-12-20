@@ -462,10 +462,69 @@ def uppdatera(data):
     DATAFIL.write_text(json.dumps(data, ensure_ascii=False, indent=1))
 
 
+NYAFIL = ROT / "nya.json"
+UTFIL = ROT / "utplock.json"
+REKLAM = re.compile(r"kod|code|rabatt|discount|promo|erbjudande|gratis|free trial|sponsor|\d ?%", re.I)
+
+
+def reklamrader(text):
+    """Bara raderna med ett reklamord och raden före och efter: en fjärdedel av texten, för Claude att läsa."""
+    rader = text.splitlines()
+    behall = {j for i, r in enumerate(rader) if REKLAM.search(r) for j in (i - 1, i, i + 1)}
+    return "\n".join(r for i, r in enumerate(rader) if i in behall)
+
+
+def hamta_nya(data):
+    """Utan API-nyckel, steg 1: nya avsnitt som kan ha erbjudanden skrivs till nya.json, där Claude läser dem."""
+    grans = (date.today() - timedelta(days=MAX_ALDER)).isoformat()
+    ut = []
+    for url, land in las_poddlista():
+        try:
+            podd, avsnitt = tolka_flode(hamta(url))
+        except Exception as fel:  # ett trasigt flöde får inte stoppa resten
+            print(f"FEL flöde {url}: {fel}", file=sys.stderr)
+            continue
+        data["land"][podd] = land
+        if podd not in data["poddar"]:
+            data["poddar"].append(podd)
+        for a in avsnitt:
+            if a["datum"] < grans or a["guid"] in data["avsnitt"]:
+                continue
+            if REKLAM.search(a["text"]):
+                ut.append({"podd": podd, **a, "text": reklamrader(a["text"])})
+            else:  # ponytail: inget reklamord, alltså inget erbjudande; Claude slipper läsa det
+                data["avsnitt"][a["guid"]] = a["datum"]
+    NYAFIL.write_text(json.dumps(ut, ensure_ascii=False, indent=1))
+    DATAFIL.write_text(json.dumps(data, ensure_ascii=False, indent=1))
+    print(f"{len(ut)} nya avsnitt i {NYAFIL.name}")
+
+
+def importera(data):
+    """Steg 2: utplock.json är [{"guid": …, "erbjudanden": [Erbjudande, …]}] för avsnitten i nya.json.
+    Avsnitt som saknas i utplock.json förblir olästa och kommer med nästa gång."""
+    nya = {a["guid"]: a for a in json.loads(NYAFIL.read_text())}
+    for r in json.loads(UTFIL.read_text()):
+        a = nya[r["guid"]]
+        erbjudanden = [Erbjudande(**e).model_dump() for e in r["erbjudanden"]]  # kontrollerar fälten
+        data["avsnitt"][a["guid"]] = a["datum"]
+        for e in erbjudanden:
+            spara_erbjudande(data["koder"], a["podd"], a, e)
+    rensgrans = (date.today() - timedelta(days=90)).isoformat()
+    data["avsnitt"] = {g: d for g, d in data["avsnitt"].items() if d >= rensgrans}
+    DATAFIL.write_text(json.dumps(data, ensure_ascii=False, indent=1))
+    NYAFIL.unlink()
+    UTFIL.unlink()
+
+
 def main():
     data = json.loads(DATAFIL.read_text()) if DATAFIL.exists() else {}
     data = {"avsnitt": {}, "koder": {}, "poddar": [], "land": {}, **data}
-    if sys.argv[1:] != ["sajt"]:  # "python poddkoder.py sajt" bygger bara om sidorna ur koder.json
+    kommando = sys.argv[1:]
+    if kommando == ["hamta"]:
+        return hamta_nya(data)
+    if kommando == ["importera"]:
+        importera(data)
+    elif kommando != ["sajt"]:  # "sajt" bygger bara om sidorna ur koder.json; inget kommando kör allt via API:t
         uppdatera(data)
     generera(data, date.today())
     skriv_tabell({str(i): k for i, k in enumerate(aktuella(data["koder"], date.today()))})

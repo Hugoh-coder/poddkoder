@@ -4,3 +4,5 @@ __pycache__/
 *.bak*
 .hallmark/
 .DS_Store
+nya.json
+utplock.json

@@ -3,7 +3,10 @@ import tempfile
 from datetime import date
 from pathlib import Path
 
-from poddkoder import aktuella, generera, slug, spara_erbjudande, tolka_flode
+import json
+
+import poddkoder
+from poddkoder import aktuella, generera, importera, slug, spara_erbjudande, tolka_flode
 
 FLODE = b"""<?xml version="1.0"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel>
@@ -97,6 +100,19 @@ def test_land_markeras_och_filtreras():
     assert 'aria-pressed="true">Sverige' in start
 
 
+def test_importera_markerar_bara_utplockade_avsnitt():
+    with tempfile.TemporaryDirectory() as tmp:
+        poddkoder.NYAFIL, poddkoder.UTFIL, poddkoder.DATAFIL = (Path(tmp) / n for n in ("n.json", "u.json", "k.json"))
+        idag = date.today().isoformat()
+        poddkoder.NYAFIL.write_text(json.dumps([{"podd": "P", "guid": g, "titel": g, "datum": idag, "text": ""} for g in ("a", "b")]))
+        poddkoder.UTFIL.write_text(json.dumps([{"guid": "a", "erbjudanden": [
+            {"kod": "K1", "butik": "Butik", "rabatt": "10 %", "giltig_till": None, "lank": None, "eget": False}]}]))
+        data = {"avsnitt": {}, "koder": {}}
+        importera(data)
+    assert list(data["avsnitt"]) == ["a"]  # b fanns inte i utplock.json och provas igen nästa vecka
+    assert [k["kod"] for k in data["koder"].values()] == ["K1"]
+
+
 if __name__ == "__main__":
     test_tolka_flode()
     test_tolka_youtube()
@@ -104,4 +120,5 @@ if __name__ == "__main__":
     test_gamla_och_utgangna_koder_visas_inte()
     test_sajten_escapar_och_filtrerar_lankar()
     test_land_markeras_och_filtreras()
+    test_importera_markerar_bara_utplockade_avsnitt()
     print("ok")
