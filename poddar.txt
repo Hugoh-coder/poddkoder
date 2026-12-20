@@ -1,0 +1,253 @@
+# En RSS-adress per rad. Poddar som hade koder i avsnittsbeskrivningarna 2026-12-08.
+# Rubrikerna "# Svenska", "# Engelska", "# Tyska" och "# Franska" anger landet för raderna under (före den första är allt svenskt).
+https://feeds.acast.com/public/shows/698c573561856317a0a813d2  # Riks
+https://feeds.acast.com/public/shows/6441651b7301040011957508  # 90MinSvenskan
+https://feeds.acast.com/public/shows/64c280f10a9bc70011a7eaf9  # Viva Fotboll
+https://feeds.acast.com/public/shows/b3f0e1ca-cd23-48f2-9a41-9974fbfab708  # Paus - guidade meditationer
+https://feed.pod.space/bastalivet  # Bästa livet
+https://anchor.fm/s/e87e1164/podcast/rss  # Narrens Resa
+https://feed.pod.space/veckanstrade  # Veckans Trade
+https://feed.pod.space/dellasport  # Della Monde
+https://feeds.acast.com/public/shows/624410073f53010013b8529f  # Skräckstunden
+https://rss.libsyn.com/shows/106345/destinations/573787.xml  # Lagom Kondition
+https://anchor.fm/s/10de71d38/podcast/rss  # Poké Podden
+https://rss.libsyn.com/shows/233666/destinations/1729274.xml  # Spring Snyggt - med Jesus och Manne
+https://feed.pod.space/amk_morgon  # AMK Morgon
+https://feeds.acast.com/public/shows/cc18db03-96e0-5fcc-8a19-13b6b5c8351d  # Systrarna Elfstrands Hästpodd
+https://anchor.fm/s/94d28004/podcast/rss  # Forum med Saga och Myrna
+https://feed.podbean.com/livetpagarpodcast/feed.xml  # Livet pågår - din coachningpodcast
+https://anchor.fm/s/10f393cfc/podcast/rss  # Din ADHD-coach
+https://feed.podbean.com/smalaskidor/feed.xml  # Smala Skidor
+https://feed.podbean.com/maratonlabbet/feed.xml  # Maratonlabbet
+https://feeds.acast.com/public/shows/68cd09bdf5e00f6ca4f17b83  # Innebandycentralen
+https://feeds.soundcloud.com/users/soundcloud:users:832500679/sounds.rss  # Drottninggatan Podcast
+https://anchor.fm/s/115280d00/podcast/rss  # Fri Tanke podcast
+https://feeds.soundcloud.com/users/soundcloud:users:343245925/sounds.rss  # CykelwebbenPodden
+https://anchor.fm/s/10af56418/podcast/rss  # Frolle & Svahn
+https://feed.pod.space/universumshemligheter  # Universums Hemligheter
+https://feeds.acast.com/public/shows/69823bafa4fd9ee51346d860  # Mellan passen med Fanny & Mathias
+https://feeds.acast.com/public/shows/69cab42592d007a7651422b3  # Gastric Fantastic Podd
+https://feeds.acast.com/public/shows/62dbd9dddfa4450013f2a344  # Health for wealth
+https://feeds.acast.com/public/shows/1dc963a6-d284-44e0-a083-c6074c2d33d3  # Spöktimmen
+https://anchor.fm/s/11004bc4c/podcast/rss  # Suhonen möter
+https://feeds.acast.com/public/shows/69ef70bde569441e23518d61  # Sida för sida
+https://feeds.acast.com/public/shows/645b54f9beaab40011bbfdef  # I väntan på katastrofen
+https://feeds.acast.com/public/shows/6779cbcf2eb550d3c6ab0593  # Snacka om
+https://anchor.fm/s/1118419b4/podcast/rss  # Penny's parenting
+https://rss.libsyn.com/shows/53807/destinations/196108.xml  # Hundpodden Vår Bästa Vän
+https://anchor.fm/s/fff872d0/podcast/rss  # Assistanshundarna
+https://feeds.acast.com/public/shows/676862cc8e646d14de9b518a  # Mamma sa att...
+https://anchor.fm/s/da77ca10/podcast/rss  # MitheraPodden
+https://anchor.fm/s/10d4b6f50/podcast/rss  # Spirit-Mellan världar
+https://feeds.acast.com/public/shows/67d1ab7a2649312dd5ce6621  # Lag&Avtal podcast
+https://feeds.acast.com/public/shows/699894721b49b62ccc8e073c  # Liteschysstare podcast
+https://anchor.fm/s/10e20a814/podcast/rss  # True Crime med Paulina
+https://feeds.acast.com/public/shows/68f943d47f8d776a0b90a224  # Lyckopodden
+https://anchor.fm/s/f467af58/podcast/rss  # Coltings Nakna Sanning
+https://feeds.acast.com/public/shows/632840055e1c0e0012bbbdc0  # "På insidan" - Med Björn Nordberg
+https://feeds.acast.com/public/shows/6af224bb4639eb370f83e76a  # Måndag igen!
+https://anchor.fm/s/1bca02b8/podcast/rss  # Äktenskapspodden
+https://feeds.acast.com/public/shows/eedae0df-d8b0-4a64-965e-d0f8441e2c73  # Sex på riktigt - med Marika Smith
+https://anchor.fm/s/c3dd566c/podcast/rss  # Löpning & Livet med Fredrik och Simon
+https://feeds.acast.com/public/shows/a150e11c-c3a3-4dd6-b6c8-37ecc7b440f6  # Studio Allsvenskan
+https://feed.pod.space/crazytown  # Crazy Town
+https://rss.buzzsprout.com/2499868.rss  # Börsens Finest
+https://feeds.acast.com/public/shows/65e08eb0bec0f3001603ecb8  # Sparmakarpodden
+https://feeds.acast.com/public/shows/60c356060f75f600192eac7f  # Kvalitetsaktiepodden
+https://feeds.transistor.fm/fritt-fall  # Fritt fall
+https://rss.podplaystudio.com/1571.xml  # Minnesluckan - med Nicke och Janne
+https://feeds.acast.com/public/shows/68efc85051a2f46134cda3e1  # Historier Sällan Berättade
+https://anchor.fm/s/1170d79c0/podcast/rss  # Meditera Mera — din guide till ett liv i närvaro
+https://feeds.acast.com/public/shows/686fe479ea74e132fb92e8a8  # Hos Psykologen
+https://anchor.fm/s/c5e92e54/podcast/rss  # Det inre skiftet med Helena Önneby - en podcast om att leva autentiskt
+https://feed.pod.space/malmoude  # Malmö Ude
+https://api.riverside.com/hosting/IOI13bpi.rss  # Projektpuls
+https://anchor.fm/s/e80e16fc/podcast/rss  # Energipodden
+
+# YouTube-kanaler: https://www.youtube.com/feeds/videos.xml?channel_id=<kanal-id>, ger de senaste 15 videorna
+https://www.youtube.com/feeds/videos.xml?channel_id=UCfCnKMHKelg36c9QSDJeiiw  # matildaperssooon
+https://www.youtube.com/feeds/videos.xml?channel_id=UCJkOyjgTW2XrQz6y5sv3E_A  # Hampus Hedström
+# Hittade via Apify-sökning på "rabattkod" m.fl. (Sverige, dec 2026). Siffran = prenumeranter.
+https://www.youtube.com/feeds/videos.xml?channel_id=UCDa8HbNrmkFhKKOeiB7JaRw  # Teo (1.4M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC6WAeYfHfNgaf9DNg5OAdKQ  # JLC (994k)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCosw_sWl7ABDSYplinvuYgA  # Margareta Grääs (163k)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCBRWyOTWNfm3dWLKSZ0b2gg  # Vinsmart (72k)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCV6raSHgmxQA3i0HI2xeFBQ  # Merchsweden (68k)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCKmv6v-VcRb-vAA_DDyZijw  # Stefan Bergman (44k)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCxlyZVZFRkkZ0rvbRt4_0Sg  # Dyhrs garage (37k)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCGDWUY8_uHYcTERj4baDSrw  # DobbTV Fotboll (34k)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCuE8HihCmYJWJgfq92rdXJQ  # Ida Halonen Bomban (32k)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC_vG2XttGhziP4ArppfftBQ  # Kevin Dell (28k)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCiGv-M054YCT_LJrqxnwC1w  # HockeyNews (25k)
+https://www.youtube.com/feeds/videos.xml?channel_id=UChyg5ToXPW4LMtXv_OYUOGg  # Femifix Fixer Upper (24k)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCxsgePuF_aaXnzo8BrEGXRw  # Agneta & Markku Freedom Living (22k)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCIVMZuK7OXcw2GAwFgpBFoQ  # Våra Husbilsresor (19k)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCNLwfx8fMbBB8_0I54mTtNg  # KZR MEDIA (19k)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCK7WlUrG4QYVf2udJgUugKw  # Ashkan Aghili (18k)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCJ2Q-NXrYGni1gybKVoriNw  # Volvosweden.se (15k)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCEgzeDoITNZYpic903CNsbg  # GlampingExplorer (15k)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCeENYLTh7znOukwCm1NECfg  # Grejar lite (12k)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCNi0xTGtorghjczIKUC6mVA  # Morgan & Jessica (12k)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC-VWO08C3q-Mj8h9AJifG5g  # Sundhult (10k)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCMnxyeXbspw57JH-dSP7o6g  # Mr Åhlin (10k)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC5Hu9iBaQfjBCzjbiafxzHA  # Livet med Tidström (9k)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCw29lKZFnubFyzLJ7CRPVLg  # Hugo Nordahl (8k)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCTR9ijBHD7caMf2fv0wdt4Q  # Skyttebloggen (7k)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCEfFJCP6pKDMy8hzvQYVCBg  # Thullen's Garage (6k)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCiZtJ8HdpUTWswOgiyzBL_w  # ERIKA (5k)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCpxg0BNvGRUPGahO3IWjCGA  # The Jonssons (5k)
+
+# Internationella YouTube-kanaler, hittade via Apify-sökning (dec 2026). Siffran = prenumeranter.
+# Engelska (USA/UK m.fl.)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCtHaxi4GTYDpJgMSGy7AeSw  # Michael Reeves (7.9M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC9r9HYFxEQOBXSopFS61ZWg  # MeidasTouch (6.5M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC4ijq8Cg-8zQKx8OH12dUSw  # Kara and Nate (4.6M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCsBjURrPoezykLs9EqgamOA  # Fireship (4.4M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCuhwvTYFvVZjyBVXc9T7CrA  # Dan and Phil (3.1M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC9_p50tH3WmMslWRWKnM7dQ  # Adam Ragusea (2.6M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCqJODva8CJ_JTbi5ssC2L-g  # Michelle Choi (2.4M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC_iUeUzozCHEReJ-shKcCYA  # Internet Anarchist (1.9M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCCsiAKRKcgzA_372WbXNBaw  # Dr. Steve Turley (1.7M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCHnvkTfvVeGHwj3PofrFL2g  # Dara Tah (1.6M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCtRFmSyL4fSLQkn-wMqlmdA  # History of the Universe (1.1M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC0Xuyhv0xzZVYqkd_2oEh9A  # Nikki Delventhal (1.0M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCGkAebzIWfSm7upwZ1UIsAg  # Braden Langley (0.8M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCqit4NtRDfdEHKX_zgmAwrg  # Morning Brew (0.7M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC7qCAvNXX0Pi05tufrDN0XQ  # Adam Carolla (0.7M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCaJiHWcjkaZRpwP_PEXCT5Q  # Lila Rose (0.6M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCvKGiwSwqd92gUoxJI3W_fw  # The Joy Reid Show (0.5M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCYXlRJxXcBmE3uuKyC7JaCA  # Alaska Cabin Adventures (0.5M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCG194dcgO3jBKxaBbY4Gc4Q  # Darling Desi (0.5M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCg3qSmPvevBWGxwhiQxuiQQ  # CarlosStory (0.5M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCg-e04O2EHuoIq2sLNJ9JoA  # PufferTV (0.5M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCXUaIE0HVALOAesLNc1T1bw  # MIKE RICH (0.3M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCH9m-hQ86lby7pU6ausvAJQ  # Pretty Over Fifty (0.3M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCz-qVkgMHSvLVyMgqRgEwYQ  # NYPrepper  (0.3M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCK05AM3Ed_ckARsrWdQhzig  # Commander At Home (0.3M)
+# Tyska
+https://www.youtube.com/feeds/videos.xml?channel_id=UCKGMHVipEvuZudhHD05FOYA  # Simplicissimus (2.6M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCNCktfoFAXtXnMlhjyc9SPA  # tomatolix (2.6M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCn0ITRHWS64_zRz5WWeQBkQ  # The Real Life Guys (2.1M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCW6SLCuRXuUFWbQH563D0Hw  # EliasN97 (1.7M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCdTt6nTzvK96D6TDCGEBkSg  # DAVE (1.5M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCAJaqfNOQdfsoP_Yzq0-fEw  # OMID MOUAZZEN (1.4M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCOTyb6e_v9cz2Bu7VzFW7tg  # KeysJore (1.4M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCh24_9600fCJemez4RgoOmw  # Marvin (1.4M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCGRb1WmL-v6AxZRLbcdXD_Q  # Fritz Meinecke - Live (1.1M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCa2ikhDgZNB01WGmvI8784A  # Tim Gabel (1.1M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCGgJQ2RbUW99O_kVzlshvGg  # OttoBulletproof (0.8M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCRk2rqyUr7OpV77jaGLtXWw  # AbuGoku (0.8M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCu9MINYS18qM1WOc7Qm3uXg  # Bernd Zehner (0.7M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCpTQ3wtr2BSG1J9VESsDOwA  # Urs Kalecinski (0.7M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC4psZiwQ7Iw2ypKcK7k2a-A  # Insolito (0.6M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCFBapHA35loZ3KZwT_z3BsQ  # Game Two (0.5M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCaWbn671XbI1GLTgndyI7gQ  # Andreas Schmitz (Der Akku Doktor) (0.5M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCTkYT9IjUuhmkXbwYEohIwQ  # Astro-Tim (0.4M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCiZnK4X73okItJqaCs2YDOQ  # Car Maniac (0.4M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCR_iFmLcHBFxc3x3CA71xvw  # Apollo News (0.3M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCaOAZtbdp0K5CCzgEXM0F6Q  # Reeze (0.3M)
+# Franska
+https://www.youtube.com/feeds/videos.xml?channel_id=UCDPK_MTu3uTUFJXRVcTJcEw  # Mcfly et Carlito (7.7M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCiFyJ_EBmF2XJuR9buWE_3A  # Unchained Gaming (7.6M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCIh7PDUAP226Pa_NtjN9Jqw  # LEGEND (3.9M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCUwluPSnFtB0Jfxg0GXaKyA  # CodFamilya _ (2.8M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCwDeagCMN0rTg5-r3s9AINA  # GotagaTV (2.5M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCNMJiOohMtdGClWdc4LScBg  # ZetFar (2.1M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCB9gfNOymNLIm5J8lf4MhtA  # Sylvain Lyve (2.1M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC1iLfWw_KN-UrEDLSdd3L_A  # Studio Danielle (1.8M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC5X4e8ScZI2AFd_vkjSoyoQ  # AstronoGeek (1.1M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCy0I5Hcl2k7dN4UdZTedfeQ  # Hit the Road (1.0M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCWedHS9qKebauVIK2J7383g  # Underscore_ (1.0M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCKjj2xrGwqnFqVfTXI1t2jA  # Eric & Ramzy (0.8M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCJFBmrpBmGnpI0OOV0IbxNQ  # Mayadorable (0.7M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC-6TxFNjRXDwCBicVMmK5vg  # Kyan Khojandi (0.6M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCW0c8H6A5860RyfkXwxBpnQ  # Nico Mathieux (0.6M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCQ7v5VIGY_X0OK6FIYgrMrg  # Eliott & Lilian and ISS (0.4M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCkMsSGlEMPRxhqvGj6qeucQ  # 12 Parsecs (0.3M)
+# Engelska, omgång 2 (USA, Kanada, UK)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCq6VFHwMzcMXbuKyG7SQYIg  # penguinz0 (18.3M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCXuqSBlHAE6Xw-yeJA0Tunw  # Linus Tech Tips (17.0M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC68TLK0mAEzUyHx5x5k-S1Q  # Jeff Nippard (8.8M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCNvzD7Z-g64bPXxGzaQaa4g  # gameranx (8.7M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCmTe0LsfEbpkDpgrxKAWbRA  # Bob & Brad (5.5M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC9CuvdOVfMPvKCiwdGKL3cQ  # GameGrumps (5.5M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC0ng0jJflTuJBBH5DGvr1Pw  # Tina Yong and Foxie (3.9M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCVQJZE_on7It_pEv6tn-jdA  # Sydney Cummings Houdyshell (3.3M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC19OYOBqkgVqgTIQxbsPdlw  # ThatDudeCanCook (2.5M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCQCrKxBj5Id79syQEsY2Qxg  # Simon Wilson (2.3M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC4JX40jDee_tINbkjycV4Sg  # Tech With Tim (2.1M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCejzv0MInydp0Isrza8e0tw  # Jenna Phipps (1.5M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCuL-5ytBmu6KG0BwjSFaD0g  # NOT ANOTHER COOKING SHOW (1.4M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCgFkhHePN1RqdTRsBFSvAVQ  # HAXMAN (1.3M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCi_58-g6BjEkhbYRtXBDTHg  # Julia Pacheco (1.1M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCji7wwhcGBhI0MIlxytFp4Q  # Kelly Strack (1.1M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCH1kIzuOiRii_OwMet-DBZg  # Chef Billy Parisi (1.1M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCEk2RXhmy1ocxgGK-zNU-sQ  # Unsubscribe Podcast (1.0M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCq62rsLFmZ5QxJ-xjhRqgFg  # Vermax (1.0M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCziz6FiCnkyQ810X7qXFMZw  # Mr. Build It (1.0M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCIxmWUbe4OZuMDJKIHKwwKg  # Acre Homestead (1.0M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCpXJtZWhOZ-73Vbp-gcsGkQ  # Andrew Lowe (0.9M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCkWYei5MULuRDhH7uxtZqqA  # SeniorShape Fitness (0.9M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCQdxE3tUpHOKQ5zK-_fOBjg  # Tia Weston (0.9M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCgUvk6jVaf-1uKOqG8XNcaQ  # savagegeese (0.9M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC9zEqIwv7yPQ8IlzNYpB_Aw  # Keltie O'Connor (0.8M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC-DnBn8Z9PaYuGF5nXA8Rfg  # Aseel Soueid (0.7M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC0wN7fS1ATmM4ZTafhB9oBg  # Erica Arndt (0.6M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCZLruqw8oU3OA90ebHMMq3w  # ZLANER (0.6M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCKUIPcAsg6zlG_qCMucq3AA  # Milly - Belgrave Villa Renovation (0.6M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC3nPaf5MeeDTHA2JN7clidg  # Bellular News (0.6M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC1tKrA3PQlDzKzmhgq7wPPQ  # Pasta Grammar (0.5M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCrujKGZ0YHwxMhN2-OwleRQ  # Remove Before Race (0.4M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCVYbUVLrZ6pEBfYV_UyvItA  # Mark Wildman (0.4M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UChRPxEtVjOnubXwXC0dm6Uw  # Away Together w/ Nik and Allie (0.4M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC8nyR33nPoLN2PkJwN6OKvg  # Logan Ai News (0.4M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCj-rlVpIT6j44ONTKbu2QNw  # Mandy in the Making (0.4M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC_1nZUpPS6jFv5Pn3f85CaA  # Lumnah Acres (0.4M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCOjOqr5SIDpgBssNz1XiVJw  # Mary's Test Kitchen (0.4M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC3-xcOU2D7f9XA5JQm2Lgtw  # Regan Grimes (0.4M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCLdTYHvdML-EXsPeiiYJLqA  # Kim Java (0.4M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCG6SRvBGIXRRo3HoLMdrWsw  # All Wings Everything (0.4M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCfv7-e6_6ZhvDL9-7Yw5OVA  # Ryan Shaw (0.4M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCYQ_tcF9sDcAzXm1d0n6UcA  # Olivia Lawson (0.3M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC9a9QdSChfxJ5zj_UHyxCgQ  # Mel (0.3M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCIicfObcofgCrfkBwlvdjuA  # Attach (0.3M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC4JeC3OwB765w9wFbSc6KZA  # Jordan Jensen (0.3M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC-yfie28pjtcAnT6EL_r0xg  # Workin' with Wolkon (0.3M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCC1Mi4fVXKETdFGDlW7rC3w  # Gjeebs (0.3M)
+# Engelska, omgång 3 (UK och Australien)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCw1SQ6QRRtfAhrN_cjkrOgA  # LazarBeam (23.3M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCMiJRAwDNSNzuYeN2uWa0pA  # Mrwhosetheboss (23.2M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCzH3H8sRfqH3rEVZcpTV2Cw  # MrRoflWaffles (2.5M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCiWPU83VmOXjQ6xY0gIrhIQ  # fabulous50s (2.3M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCd6vEDS3SOhWbXZrxbrf_bw  # SAMTIME (0.7M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCtZZSUSt7iglO3TLE56pDNA  # Very Really Good (0.6M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCvISE7GgoP8-x5WZzECSwvw  # Josh Brett (0.6M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCZhpV4oDH7N7vF84ZI4GDuQ  # Uwos Lab (0.6M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCbWncaJZ7ynkv28k1wlpFsw  # High Peak Autos (0.6M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCdaxLVMrpOk1ODGaR3FiZ6g  # Malini Angelica (0.4M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCjI2MGIqlr1iDdswSP7U_4g  # Moe Money (0.3M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCWY3StPWKQ2-AOg57FcZ5Bw  # The Chic Code Channel (0.3M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC_KbSd9fby8UeLU7M6eXeRQ  # Tabletop Tactics (0.3M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCQJ_vxBJSidR3SCkMjbzVEw  # Abby Askew (0.3M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC8Nq-SrQLyc0DYuPrj0Y9uw  # Pampered Wolf (0.2M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCZZwilU9bYdS-phW3M7lv6g  # Sun Kissed Bucket List (0.2M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCXRQUP6bZ0t5XaQyRh0bVlw  # Scottish Car Clan (0.2M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCx-PpwbajI5ToAY0WwJO2Kg  # PortalRunner (0.2M)
+# Engelska, omgång 4 (Kanada och Nya Zeeland)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCIa6iQD0ecZols-CUuMdNAw  # YoBoy PIZZA (3.00M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCvcRA2Hva1lULVf4GCouH8w  # Dawid Does Tech Stuff (0.78M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCzMqh1sFIvSnr2RgJ4qvIyQ  # Big Water Guy (0.43M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCcg171okllPcyT6Sm5iBb7A  # Hockey Psychology (0.35M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC8KFae6Jz57BTV5RB-sdt0g  # Fouad Abiad Media (0.33M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCGZ0sk6WATQ73NCPyuOonmA  # Cole & Jay (0.31M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC5G8poc4XLNeS-8PJ19j9jg  # According To Nicole (0.26M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCcc_LE8kzIzcloTVAttch5w  # Dr. Jonathan Tam (0.20M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCiCe7Vwwu2b4wsu8C3IoHBw  # MakeupByCheryl (0.19M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCnlkmhqhd4ekhxcRXOT3-Wg  # Brandon Clark (0.18M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCPE1O6aGY-Vc8s9tH9EYCpQ  # nvRanger & Co.  (0.15M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCinj4zNefzg2Tp86bTXn0fA  # Amanda Z (0.14M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCl2xhZlneeNghyuZgiW7wog  # Rob Talks Hockey (0.12M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCgMQxnLWLE8YSLFnH9SHmHQ  # Blaze Grubbs (0.12M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UCddJXCPvq1FuetDu74R4TuA  # luvelka (0.12M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC8arffOPd-5ltKWF7BbsdvQ  # Catman Outdoors (0.12M)
+https://www.youtube.com/feeds/videos.xml?channel_id=UC2qxMYu8Afo2vIs6XBNDx_Q  # Two Cents Rugby (0.11M)
