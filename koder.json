@@ -3072,7 +3072,15 @@
   "yt:video:y5il4ZQmyHg": "2026-11-16",
   "yt:video:d4087IxdWpM": "2026-10-26",
   "yt:video:BwFPGYXOfAo": "2026-12-10",
-  "yt:video:oSt9JYeX8q0": "2026-12-08"
+  "yt:video:oSt9JYeX8q0": "2026-12-08",
+  "b1916cfe-b536-4ec7-b500-c400603963ba": "2026-12-20",
+  "6b12b8d93cd1cb09e18aafe7": "2026-12-20",
+  "6b28384fbaf5fbc056bf78fd": "2026-12-21",
+  "6b7747f2-7196-4f32-a371-0727bdab6276": "2026-12-21",
+  "6b183815d4f11e3b9bb27436": "2026-12-20",
+  "6b213b90fa006b31070bba21": "2026-12-21",
+  "6b27920bc12752d94aabaff1": "2026-12-20",
+  "252ee74b-1353-4443-983c-badc0a86eb6c": "2026-12-21"
  },
  "koder": {
   "90minsvenskan|après|svenskan20": {
@@ -8870,6 +8878,30 @@
    "forst_sedd": "2026-12-16",
    "senast_sedd": "2026-12-16",
    "senaste_avsnitt": "The Truth About Cheap Aliexpress Graphics Cards..."
+  },
+  "paus - guidade meditationer|paus (patreon)|paus2026": {
+   "kod": "PAUS2026",
+   "butik": "Paus (Patreon)",
+   "rabatt": "rabatt på första månaden",
+   "giltig_till": null,
+   "lank": null,
+   "eget": true,
+   "podd": "Paus - guidade meditationer",
+   "forst_sedd": "2026-12-21",
+   "senast_sedd": "2026-12-21",
+   "senaste_avsnitt": "344. Välkommen alla delar"
+  },
+  "sex på riktigt - med marika smith|sexinspiration (digitala sexlektioner)|dirty30": {
+   "kod": "DIRTY30",
+   "butik": "Sexinspiration (digitala sexlektioner)",
+   "rabatt": "30 %",
+   "giltig_till": "2026-12-24",
+   "lank": "https://sexinspiration.se/produkt-kategori/sexlektioner/",
+   "eget": true,
+   "podd": "Sex på riktigt - med Marika Smith",
+   "forst_sedd": "2026-12-20",
+   "senast_sedd": "2026-12-20",
+   "senaste_avsnitt": "294. Min julklapp till dig - nycklarna till livets oralsex!"
   }
  },
  "poddar": [
